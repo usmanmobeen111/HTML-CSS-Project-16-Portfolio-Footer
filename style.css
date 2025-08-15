@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.footer {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  padding: 50px 20px 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col {
+  flex: 1 1 250px;
+  min-width: 220px;
+}
+
+.footer-col h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.footer-col h3 span {
+  color: #ffd700;
+}
+
+.footer-col p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+  color: #ffd700;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ffd700;
+}
+
+.footer-col a {
+  color: #ddd;
+}
+
+.footer-col a:hover {
+  color: #ffd700;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+/* Footer bottom */
+.footer-bottom {
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  background-color: rgba(0, 0, 0, 0.2);
+  font-size: 0.85rem;
+}
+
+/* Tablet view */
+@media (max-width: 992px) {
+  .footer-container {
+    justify-content: center;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .footer-col {
+    flex: 1 1 100%;
+    min-width: unset;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .footer {
+    padding: 40px 15px 0;
+  }
+
+  .footer-col h3 {
+    font-size: 1.3rem;
+  }
+}
